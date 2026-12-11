@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="560" height="132">
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="210">
 <rect width="100%" height="100%" fill="#eef3ff" stroke="#c9d6f7" stroke-width="2"/>
 <text x="40" y="34" font-family="monospace" font-size="14" fill="#5b6fa8">🐱 Cat Fact of the Day</text>
-<text x="40" y="50" font-family="Georgia, serif" font-size="19" fill="#2e2e3a">Cats lived with soldiers in trenches, where</text><text x="40" y="76" font-family="Georgia, serif" font-size="19" fill="#2e2e3a">they killed mice during World War I.</text>
+<text x="40" y="50" font-family="Georgia, serif" font-size="19" fill="#2e2e3a">In 1888, more than 300,000 mummified cats were</text><text x="40" y="76" font-family="Georgia, serif" font-size="19" fill="#2e2e3a">found an Egyptian cemetery. They were stripped</text><text x="40" y="102" font-family="Georgia, serif" font-size="19" fill="#2e2e3a">of their wrappings and carted off to be used</text><text x="40" y="128" font-family="Georgia, serif" font-size="19" fill="#2e2e3a">by farmers in England and the U.S. for</text><text x="40" y="154" font-family="Georgia, serif" font-size="19" fill="#2e2e3a">fertilizer.</text>
 </svg>
