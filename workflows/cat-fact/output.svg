@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="560" height="132">
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="184">
 <rect width="100%" height="100%" fill="#eef3ff" stroke="#c9d6f7" stroke-width="2"/>
 <text x="40" y="34" font-family="monospace" font-size="14" fill="#5b6fa8">🐱 Cat Fact of the Day</text>
-<text x="40" y="50" font-family="Georgia, serif" font-size="19" fill="#2e2e3a">Cats make about 100 different sounds. Dogs</text><text x="40" y="76" font-family="Georgia, serif" font-size="19" fill="#2e2e3a">make only about 10.</text>
+<text x="40" y="50" font-family="Georgia, serif" font-size="19" fill="#2e2e3a">The Maine Coon cat is America&#x27;s only natural</text><text x="40" y="76" font-family="Georgia, serif" font-size="19" fill="#2e2e3a">breed of domestic feline. It is 4 to 5 times</text><text x="40" y="102" font-family="Georgia, serif" font-size="19" fill="#2e2e3a">larger than the Singapura, the smallest breed</text><text x="40" y="128" font-family="Georgia, serif" font-size="19" fill="#2e2e3a">of cat.</text>
 </svg>
